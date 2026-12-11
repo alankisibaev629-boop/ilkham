@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="headlessdweller"
+version="1.0.0"
+displayName="Безголовый (Headless Dweller)"
+description='''
+Хоррор-мод в стиле Dweller. Безголовое существо с топором следит за вами с первого дня, строит пугающие структуры, ломает кровати и оставляет послания.
+'''
+
+[[dependencies.headlessdweller]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.headlessdweller]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
